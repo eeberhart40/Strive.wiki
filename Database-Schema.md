@@ -32,7 +32,7 @@
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
 | `user_id`         | integer   | not null, indexed, foreign key| 
-| `AVG rides/week   | integer   | not null,                     |
+| `AVG rides/week`  | integer   | not null,                     |
 | `AVG miles/week`  | integer   | not null,                     |
 | `AVG time/week`   | string    | not null,                     |
 | `longestRide_id`  | integer   | not null, indexed, foreign key|
