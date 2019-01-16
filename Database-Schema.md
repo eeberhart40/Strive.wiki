@@ -38,9 +38,9 @@
 | `longestRide_id`  | integer   | not null, indexed, foreign key|
 | `biggestClimb_id` | integer   | not null, indexed, foreign key| 
 
-+'user_id' references 'users'
-+'longestRide_id' references 'activities'
-+'biggestClimb_id' references 'activities'
-+index on ':user_id, unique: true'
-+index on 'longestRide_id, unique: true'
-+index on 'biggestClimb_id, unique: true'
++ 'user_id' references 'users'
++ 'longestRide_id' references 'activities'
++ 'biggestClimb_id' references 'activities'
++ index on ':user_id, unique: true'
++ index on 'longestRide_id, unique: true'
++ index on 'biggestClimb_id, unique: true'
