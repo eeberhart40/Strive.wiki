@@ -9,8 +9,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `name'
-+ index on 'email', unique: true
++ index on `name`
++ index on `email, unique: true`
 + index on `session_token, unique: true`
 
 ## `activities`
@@ -24,7 +24,7 @@
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-+ 'user_id' references 'users'
++ `user_id` references `users`
 + index on `user_id`
 
 ## `statistics`
@@ -38,9 +38,9 @@
 | `longestRide_id`  | integer   | not null, indexed, foreign key|
 | `biggestClimb_id` | integer   | not null, indexed, foreign key| 
 
-+ 'user_id' references 'users'
-+ 'longestRide_id' references 'activities'
-+ 'biggestClimb_id' references 'activities'
-+ index on ':user_id, unique: true'
-+ index on 'longestRide_id, unique: true'
-+ index on 'biggestClimb_id, unique: true'
++ `user_id` references `users`
++ `longestRide_id` references `activities`
++ `biggestClimb_id` references `activities`
++ index on `:user_id, unique: true`
++ index on `longestRide_id, unique: true`
++ index on `biggestClimb_id, unique: true`
