@@ -20,7 +20,7 @@
 | `user_id`         | float     | not null, indexed, foreign key| 
 | `distance`        | float     | not null                      |        
 | `elevation gain`  | integer   | not null                      |
-| 'total time`      | string    | not null                      |
+| `total time`      | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
@@ -34,7 +34,7 @@
 | `user_id`         | integer   | not null, indexed, foreign key| 
 | `AVG rides/week   | integer   | not null,                     |
 | `AVG miles/week`  | integer   | not null,                     |
-| 'AVG time/week`   | string    | not null,                     |
+| `AVG time/week`   | string    | not null,                     |
 | `longestRide_id`  | integer   | not null, indexed, foreign key|
 | `biggestClimb_id` | integer   | not null, indexed, foreign key| 
 
