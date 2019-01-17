@@ -1,6 +1,7 @@
+```js
 {
   entities: {
-   users: {
+    users: {
       13: {
         id: 13,
         name: "Bad Frank",
@@ -18,7 +19,7 @@
     activities: {
       4: {
         id: 4,
-        userId: 13
+        userId: 13,
         type: mtn bike
         distance: 9.9 miles
         elevation gain: 1563 ft
@@ -27,7 +28,7 @@
       },
       7: {
         id: 7,
-        userId: 13,
+        userId: 40,
         type: trail run
         distance: 6.3 miles
         elevation gain: 342 ft
@@ -54,7 +55,6 @@
         AVG time/week: 7 hrs
         longestRide_id: 98
         biggestClimb_id: 56
-        
       }
     }
   },
@@ -64,5 +64,6 @@
   errors: {
     login: ["Incorrect username/password"],
   },
-  session: { currentUserId: 40 }
+  session: { currentUserId: 13 }
 }
+```
