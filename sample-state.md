@@ -23,7 +23,7 @@
         type: mtn bike
         distance: 9.9 miles
         elevation gain: 1563 ft
-        total time: 1hr 23 mins
+        total time: 1 hr 23 mins
         description: "Stratham Hill w/digby. cold. rear tire not holding air."
       },
       7: {
