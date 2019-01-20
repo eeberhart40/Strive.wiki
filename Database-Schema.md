@@ -49,7 +49,7 @@
 | `id`              | integer   | not null, primary key         |
 | `user_id`         | integer   | not null, indexed, foreign key| 
 | `total activities`| integer   | not null,                     |
-| `total miles`     | integer   | not null,                     |
+| `total miles`     | float     | not null,                     |
 | `longest Ride_id` | integer   | not null, indexed, foreign key|
 | `biggestClimb_id` | integer   | not null, indexed, foreign key| 
 
