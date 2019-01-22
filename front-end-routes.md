@@ -32,3 +32,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ActivityForm`
 + `/athletes/:athleteId`
   + `ProfileComponent`
++ `/athletes/:athleteId/training_log`
+  + `TrainingLog`
