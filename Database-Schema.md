@@ -1,4 +1,4 @@
-## `users`
+## `athletes`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -17,7 +17,7 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `user_id`         | integer   | not null, indexed, foreign key| 
+| `athlete_id`         | integer   | not null, indexed, foreign key| 
 | `route type`      | string    | not null                      | 
 | `distance`        | float     | not null                      |        
 | `elevation`       | integer   | not null                      |
@@ -26,27 +26,27 @@
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-+ index on `user_id, unique: true`
++ index on `athlete_id, unique: true`
 
 ## `activities`
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `user_id`         | integer   | not null, indexed, foreign key| 
+| `athlete_id`         | integer   | not null, indexed, foreign key| 
 | `route_id`        | integer   | not null, indexed, foreign key| 
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-+ `user_id` references `users`
++ `athlete_id` references `athletes`
 + `route_id` references `routes`
-+ index on `user_id`
++ index on `athlete_id`
 + index on `route_id`
 
 ## `activity Statistics`
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `user_id`         | integer   | not null, indexed, foreign key|
+| `athlete_id`         | integer   | not null, indexed, foreign key|
 | `activity_id`     | integer   | not null, indexed, foreign key|
 | `route_id`        | integer   | not null, indexed, foreign key|
 | `title`           | string    | not null                      |
@@ -60,10 +60,10 @@
 | `suffer score`    | integer   |                               | 
 | `description`     | string    |                               | 
 
-+ `user_id` references `users`
++ `athlete_id` references `athletes`
 + `route_id` references `routes`
 + `activity_id` references `activities`
-+ index on `user_id`
++ index on `athlete_id`
 + index on `route_id`
 + index on `activity_id`
 
@@ -71,15 +71,15 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `user_id`         | integer   | not null, indexed, foreign key| 
+| `athlete_id`         | integer   | not null, indexed, foreign key| 
 | `total activities`| integer   | not null,                     |
 | `total miles`     | float     | not null,                     |
 | `longest_id`      | integer   | not null, indexed, foreign key|
 | `biggestClimb_id` | integer   | not null, indexed, foreign key| 
 
-+ `user_id` references `users`
++ `athlete_id` references `athletes`
 + `longest_id` references `activities`
 + `biggestClimb_id` references `activities`
-+ index on `:user_id, unique: true`
++ index on `:athlete_id, unique: true`
 + index on `longestRide_id, unique: true`
 + index on `biggestClimb_id, unique: true`
