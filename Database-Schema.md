@@ -17,12 +17,8 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `athlete_id`         | integer   | not null, indexed, foreign key| 
-| `route type`      | string    | not null                      | 
-| `distance`        | float     | not null                      |        
-| `elevation`       | integer   | not null                      |
-| `Est. Moving Time`| time      | not null                      |
-| `route_data`      | ??        | not null                      |
+| `athlete_id`      | integer   | not null, indexed, foreign key| 
+| `route_data`      | polyline  | not null                      |
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
@@ -32,7 +28,7 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `athlete_id`         | integer   | not null, indexed, foreign key| 
+| `athlete_id`      | integer   | not null, indexed, foreign key| 
 | `route_id`        | integer   | not null, indexed, foreign key| 
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
@@ -46,17 +42,14 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:--------------------------    |
 | `id`              | integer   | not null, primary key         |
-| `athlete_id`         | integer   | not null, indexed, foreign key|
+| `athlete_id`      | integer   | not null, indexed, foreign key|
 | `activity_id`     | integer   | not null, indexed, foreign key|
-| `route_id`        | integer   | not null, indexed, foreign key|
 | `title`           | string    | not null                      |
 | `sport`           | string    | not null                      |
 | `distance`        | float     | not null,                     |
 | `elevation`       | integer   | not null                      | 
 | `date`            | dateTime  | not null                      |
-| `moving time hrs` | integer   | not null                      |   
-| `moving time mins`| integer   | not null                      | 
-| `moving time secs`| integer   | not null                      | 
+| `moving time`     | time      | not null                      |   
 | `suffer score`    | integer   |                               | 
 | `description`     | string    |                               | 
 
