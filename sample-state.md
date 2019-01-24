@@ -1,60 +1,70 @@
 ```js
 {
   entities: {
-    users: {
+    athletes: {
       13: {
         id: 13,
-        name: "Bad Frank",
+        username: "Bad Frank",
         email: "badfrank@gmail.com"
         activityIds: [4, 5],
-
       },
       40: {
         id: 40,
-        name: "David Wood",
+        username: "David Wood",
         email: "thaWOOD@gmail.com"
         activityIds: [7],
       }
+    }
+    routes: {
+      4: {
+        id: 4,
+        userId: 13,
+        route data: ??
+      },
+      7: {
+        id: 7,
+        userId: 40,
+       route data: ??
+      }
+
     }
     activities: {
       4: {
         id: 4,
         userId: 13,
-        type: mtn bike
-        distance: 9.9 miles
-        elevation gain: 1563 ft
-        total time: 1 hr 23 mins
-        description: "Stratham Hill w/digby. cold. rear tire not holding air."
+        routeId: 4
       },
       7: {
         id: 7,
         userId: 40,
-        type: trail run
-        distance: 6.3 miles
-        elevation gain: 342 ft
-        total time: 53 mins
-        description: "Huck's first trip to willowdale. dry trails"
+        routeId: 7,
       }
 
     }
-    statistics: {
+    activity statistics: {
       1: {
         id: 1,
         user_id: 13
-        AVG rides/week: 7
-        AVG miles/week: 118
-        AVG time/week: 15 hrs
-        longestRide_id: 23
-        biggestClimb_id: 45
+        activity_id: 4
+        sport: bike
+        distance: 9.9 miles
+        elevation gain: 1563 ft
+        total time: 1 hr 23 mins
+        title: "Stratham Hill w/digby"
+        description: "cold. rear tire not holding air. may have irreparably damaged wheel"
+        suffer score: 5
       },
       2: {
         id: 2,
         user_id: 40
-        AVG rides/week: 6
-        AVG miles/week: 32
-        AVG time/week: 7 hrs
-        longestRide_id: 98
-        biggestClimb_id: 56
+        activity_id: 7
+        type: run
+        distance: 6.3 miles
+        elevation gain: 342 ft
+        total time: 53 mins
+        title: "Huck's first trip to willowdale"
+        description: "trails were dry. huck stuck right with me. got spooked by some big dogs"
+        suffer score: 5
       }
     }
   },
